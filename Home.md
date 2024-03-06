@@ -6,7 +6,7 @@ Seu foco na praticidade e na experiência do usuário o torna uma opção atraen
 
 ---
 
-Membros do grupo
-Daniel Eiji Osato Yoshida - 22.121.131-1
-Igor Vicente Cutalo - 22.123.062-6
+Membros do grupo<br>
+Daniel Eiji Osato Yoshida - 22.121.131-1<br>
+Igor Vicente Cutalo - 22.123.062-6<br>
 Yuri Bykoff - 22.121.045-3
