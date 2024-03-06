@@ -25,16 +25,28 @@
 
 - Produz e mantém um catálogo com os produtos disponíveis e indisponíveis.
 
-- Avisa o usuário sobre reabastecimento de produtos em sua lista de desejos.
+- Separa os produtos e envia para o correio.
 
-- Calcula custo com frete caso escolhido pelo cliente.
+- Realiza inspeções após a devolução dos produtos.
+
+## **Correio**
+
+- Realiza a entrega
+
+- Envia o status da entrega
+
+## **Sistema**
+
+- Avisa o usuário sobre reabastecimento de produtos em sua lista de desejos.
 
 - Apresenta os locais de retirada do pedido caso escolhido. 
 
-- Separa os produtos e envia para o correio.
-
 - Apresenta o status da entrega, caso tenha sido escolhida a opção.
 
-- Realiza inspeções após a devolução dos produtos.
+- Calcula custo com frete caso escolhido pelo cliente.
+
+- Realiza cadastro do cliente
+
+- Realiza login
 
 - Mantém registros dos pedidos e das avaliações dos clientes.
