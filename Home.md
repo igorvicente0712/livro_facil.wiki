@@ -1,3 +1,7 @@
+
+![LivroFácil](https://github.com/igorvicente0712/livro_facil/assets/79584321/661b889d-74bf-4366-ba81-47788a697112)
+
+
 Bem vindo à Livro Fácil, a solução perfeita para amantes de livros físicos! 
 
 O Livros Fácil visa tornar a leitura acessível e conveniente para os usuários, permitindo que eles aluguem livros físicos sem complicações e com um baixo custo.
