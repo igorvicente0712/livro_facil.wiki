@@ -1,6 +1,4 @@
 ## **Cliente**
-- Acessa o aplicativo Livro Fácil.
-
 - Explora o catálogo de livros.
 
 - Adiciona os produtos caso disponíveis no carrinho ou solicita a notificação de reabastecimento.
@@ -25,28 +23,16 @@
 
 - Produz e mantém um catálogo com os produtos disponíveis e indisponíveis.
 
+- Avisa o usuário sobre reabastecimento de produtos em sua lista de desejos.
+
 - Separa os produtos e envia para o correio.
 
 - Realiza inspeções após a devolução dos produtos.
 
+- Avalia solicitações de reembolso.
+
 ## **Correio**
 
-- Realiza a entrega
+- Realiza as entregas para o cliente ou do cliente para a Livros Fácil (devolução)
 
-- Envia o status da entrega
-
-## **Sistema**
-
-- Avisa o usuário sobre reabastecimento de produtos em sua lista de desejos.
-
-- Apresenta os locais de retirada do pedido caso escolhido. 
-
-- Apresenta o status da entrega, caso tenha sido escolhida a opção.
-
-- Calcula custo com frete caso escolhido pelo cliente.
-
-- Realiza cadastro do cliente
-
-- Realiza login
-
-- Mantém registros dos pedidos e das avaliações dos clientes.
+- Notifica sobre os status das entregas
