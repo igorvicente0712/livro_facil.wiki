@@ -3,9 +3,7 @@
 
 - Adiciona os produtos caso disponíveis no carrinho ou solicita a notificação de reabastecimento.
 
-- Caso logado, prossegue para o final da compra. Caso contrário, é enviado para a área de registro.
-
-- Seleciona a opção de entrega ou agendamento para retirada.
+- Escolhe entre as opções de entrega ou agendamento para retirada.
 
 - Confirma o pedido.
 
@@ -19,6 +17,12 @@
 
 - Avalia os produtos e as suas condições.
 
+- Solicita reembolso, caso veja necessidade.
+
+- Responde formulário de reembolso.
+
+- Envia os produtos aos correios, caso queira troca ou reembolso.
+
 ## **Livro Fácil**
 
 - Produz e mantém um catálogo com os produtos disponíveis e indisponíveis.
@@ -28,6 +32,8 @@
 - Separa os produtos e envia para o correio.
 
 - Realiza inspeções após a devolução dos produtos.
+
+- Produz e encaminha formulário de reembolso.
 
 - Avalia solicitações de reembolso.
 
