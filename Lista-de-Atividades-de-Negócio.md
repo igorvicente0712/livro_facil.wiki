@@ -21,7 +21,7 @@
 
 - Responde formulário de reembolso.
 
-- Envia os produtos aos correios, caso queira troca ou reembolso.
+- Envia os produtos aos correios para troca ou reembolso.
 
 ## **Livro Fácil**
 
@@ -39,6 +39,6 @@
 
 ## **Correio**
 
-- Realiza as entregas para o cliente ou do cliente para a Livros Fácil (devolução)
+- Realiza as entregas para o cliente ou do cliente para a Livros Fácil (devolução).
 
-- Notifica sobre os status das entregas
+- Notifica sobre os status das entregas.
