@@ -9,6 +9,8 @@
 
 - Realiza o pagamento.
 
+- Se não disponível ativa notificação de reabastecimento 
+
 - Acompanha o procedimento da entrega.
 
 - Pode solicitar alterações no pedido ou cancelamento, se necessário.
@@ -31,13 +33,19 @@
 
 - Separa os produtos e envia para o correio.
 
+- Atualiza a situação de entrega 
+
 - Realiza inspeções após a devolução dos produtos.
 
 - Produz e encaminha formulário de reembolso.
 
 - Avalia solicitações de reembolso.
 
+- Realiza o estorno ou a troca do produtos
+
 ## **Correio**
+
+- Recebe a encomenda 
 
 - Realiza as entregas para o cliente ou do cliente para a Livros Fácil (devolução).
 
