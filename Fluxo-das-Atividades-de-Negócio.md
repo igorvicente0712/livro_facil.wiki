@@ -7,5 +7,5 @@
 ## **Processo de Reembolso e Arrependimento**
 ![reembolso drawio](https://github.com/igorvicente0712/livro_facil/assets/79584321/1123b873-d71b-4af1-a6b8-46f11c449c6f)
 
-## **Inspeção de Integridade de Produtos**
-![inspecao drawio](https://github.com/igorvicente0712/livro_facil/assets/79584321/9f21da03-3153-4c75-b2f4-b73b3d0ad2cb)
+## **Devolução de Produtos**
+![devolucao drawio](https://github.com/igorvicente0712/livro_facil/assets/79584321/7e3bef5b-5d3b-47f8-aca2-bc7a93e26c95)
