@@ -1,4 +1,5 @@
 ## **Cliente**
+
 - Explora o catálogo de livros.
 
 - Adiciona os produtos caso disponíveis no carrinho ou solicita a notificação de reabastecimento.
@@ -9,13 +10,15 @@
 
 - Realiza o pagamento.
 
-- Se não disponível ativa notificação de reabastecimento 
+- Se não disponível ativa notificação de reabastecimento.
 
 - Acompanha o procedimento da entrega.
 
 - Pode solicitar alterações no pedido ou cancelamento, se necessário.
 
 - Atualiza as informações do perfil, caso haja alterações.
+
+- Devolve os produtos até a data de devolução.
 
 - Avalia os produtos e as suas condições.
 
@@ -33,19 +36,21 @@
 
 - Separa os produtos e envia para o correio.
 
-- Atualiza a situação de entrega 
+- Atualiza a situação de entrega.
 
 - Realiza inspeções após a devolução dos produtos.
+
+- Envia formulário de satisfação ao cliente.
 
 - Produz e encaminha formulário de reembolso.
 
 - Avalia solicitações de reembolso.
 
-- Realiza o estorno ou a troca do produtos
+- Realiza o estorno ou a troca do produtos.
 
 ## **Correio**
 
-- Recebe a encomenda 
+- Recebe a encomenda .
 
 - Realiza as entregas para o cliente ou do cliente para a Livros Fácil (devolução).
 
