@@ -3,9 +3,9 @@
 
 Bem vindo à Livro Fácil, a solução perfeita para amantes de livros físicos! 
 
-O Livros Fácil visa tornar a leitura acessível e conveniente para os usuários, permitindo que eles aluguem livros físicos sem complicações e com um baixo custo.
+Você busca conhecimentos novos, mas os livros que todos indicam custam uma fortuna? O Livros Fácil visa resolver esse problema, tornando a leitura acessível e conveniente para os usuários, permitindo que eles aluguem livros físicos sem complicações e com um baixo custo.
 
-Seu foco na praticidade e na experiência do usuário o torna uma opção atraente para os amantes da leitura que não pretendem gastar uma fortuna.
+Seu foco na praticidade e na experiência do usuário o torna uma opção atraente para os amantes da leitura que não pretendem gastar muito, enquanto mantém a qualidade da experiência de ter um livro físico em suas mãos.
 
 ---
 
