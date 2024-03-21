@@ -6,26 +6,26 @@
 
 # Funcionamento Geral do Aplicativo
 
-## Cadastro/Login
-
-`Daniel - 22.121.131-1`
-
-![Cadastro](https://github.com/igorvicente0712/livro_facil/assets/79584321/cc15b947-ccbd-4e6e-a71d-436dc37ca610)
-![Login](https://github.com/igorvicente0712/livro_facil/assets/79584321/28cb1ace-de92-485c-a500-a08e4bface7d)
-
-## Menu
+### Menu
 
 `Igor - 22.123.062-6`
 
 ![Menu (1)](https://github.com/igorvicente0712/livro_facil/assets/79584321/94acf733-855f-43f8-ac73-17eadd15eade)
 
-## Notificações
+### Notificações
 
 `Igor - 22.123.062-6`
 
 ![Notificações](https://github.com/igorvicente0712/livro_facil/assets/79584321/22f1f741-9e66-4fa4-a90b-195e7f6e5712)
 
 # Solicitação de Serviços
+
+`Daniel - 22.121.131-1`
+
+![Cadastro](https://github.com/igorvicente0712/livro_facil/assets/79584321/cc15b947-ccbd-4e6e-a71d-436dc37ca610)
+![Login](https://github.com/igorvicente0712/livro_facil/assets/79584321/28cb1ace-de92-485c-a500-a08e4bface7d)
+
+### 
 
 `Yuri - 22.121.045-3`
 
