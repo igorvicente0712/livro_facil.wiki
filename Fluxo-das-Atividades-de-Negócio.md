@@ -4,7 +4,7 @@
 ## **Serviço de Entrega**
 ![entrega drawio](https://github.com/igorvicente0712/livro_facil/assets/79584321/309298f2-e27f-4007-aa98-6cf38d566571)
 
-## **Processo de Reembolso e Arrependimento**
+## **Processo de Reembolso e Troca**
 ![reembolso drawio](https://github.com/igorvicente0712/livro_facil/assets/79584321/1123b873-d71b-4af1-a6b8-46f11c449c6f)
 
 ## **Devolução de Produtos**
