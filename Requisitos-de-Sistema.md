@@ -68,10 +68,8 @@ RF26 - O sistema deve registrar se a solicitação foi aprovada ou negada
 
 RF27 - O sistema deve apresentar o endereço de devolução dos itens a serem reembolsados ou trocados
 
-RF28 - O sistema deve registrar o recebimento dos itens
+RF28 - O sistema deve notificar o setor financeiro sobre o estorno, caso tenha sido escolhido pelo cliente
 
-RF29 - O sistema deve notificar o setor financeiro sobre o estorno, caso tenha sido escolhido pelo cliente
+RF29 - O sistema deve notificar a equipe da troca, caso tenha sido escolhido pelo cliente
 
-RF30 - O sistema deve notificar a equipe da troca, caso tenha sido escolhido pelo cliente
-
-RF31 - O sistema deve listar os itens para a troca
+RF30 - O sistema deve listar os itens para a troca
