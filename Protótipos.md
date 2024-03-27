@@ -50,7 +50,7 @@
 
 ![Status entrega](https://github.com/igorvicente0712/livro_facil/assets/79584321/8586e59d-099e-4f41-88fd-ca1fbef1386b)
 
-# Processo de Reembolso e Arrependimento
+# Processo de Reembolso e Troca
 
 `Daniel - 22.121.131-1`
 
