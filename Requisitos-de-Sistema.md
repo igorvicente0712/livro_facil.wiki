@@ -49,7 +49,7 @@ RF15 - O sistema deve emitir a separação dos itens à equipe logística
 
 RF16 - O sistema deve gerar um formulário de envio para o correio
 
-RF17 - O sistema deve enviar aos correios o formulário gerado sobre o pedido
+RF17 - O sistema deve gerar os formulário de correio do pedido
 
 RF18 - O sistema deve atualizar o status de rastreio do pedido
 
