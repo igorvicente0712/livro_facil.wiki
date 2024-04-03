@@ -71,7 +71,7 @@ RF23 - O sistema deve solicitar a avaliação do pedido ao cliente
 
 RF24 - O sistema deve permitir que os usuários solicitem reembolsos para pedidos dentro de um prazo especificado após a entrega
 
-RF25 - O sistema deve registrar a solicitação de reembolso/troca com um indentificador
+RF25 - O sistema deve registrar a solicitação de reembolso/troca com um identificador
 
 RF26 - O sistema deve apresentar a confirmação da solicitação ao cliente
 
@@ -89,13 +89,13 @@ RF31 - O sistema deve listar os itens para a troca
 
 ### Qualidade
 
-RNF01 - O sistema deve ser capaz de lidar com um grande volume de tráfego simultâneo durante períodos de pico, tendo um tempo de resposta abaixo de 2 segundos para cada requisição do cliente
+RNF01 - O sistema deve ser capaz de lidar com um grande volume de tráfego simultâneo durante períodos de pico, tendo um tempo de resposta abaixo de 3 segundos para cada requisição do cliente
 
 RNF02 - O catálogo de livros deve ser organizado através de categorias e, dentro delas, os livros devem ser organizados por popularidade para facilitar a exploração dos produtos
 
 RNF03 - O sistema deve adotar práticas de segurança robustas para proteger os dados dos clientes seguindo as normas da LGPD
 
-RNF04 - A equipe logística deve ser capaz de utilizar o sistema e verificar quais produtos devem ser separados com apenas 2 horas de treinamento, com uma taxa de erro menor que 5 produtos errados ao mês
+RNF04 - A equipe logística deve ser capaz de utilizar o sistema e verificar quais produtos devem ser separados com apenas 2 horas de treinamento, com uma taxa de erro menor que 4 produtos errados ao mês
 
 ### Técnica
 
@@ -105,6 +105,4 @@ RNF06 - A arquitetura do sistema deve ser projetada para escalar para cima ou pa
 
 RNF07 - O código e a infraestrutura do sistema devem ser organizados e documentados através de padrões internos previamente estabelecidos
 
-[//]: # (, facilitando a manutenção contínua, atualizações e implementação de novos recursos)
-
-RNF08 - O sistema deve ser capaz de integrar-se de forma segura e confiável com sistemas de pagamento online, como PayPal, para transações financeiras durante o aluguel e solicitações de reembolso/troca
+RNF08 - O sistema deve ser capaz de integrar-se de forma segura e confiável com sistemas de pagamento online para transações financeiras durante o aluguel e solicitações de reembolso/troca
