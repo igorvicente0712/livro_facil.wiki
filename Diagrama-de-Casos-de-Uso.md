@@ -1,3 +1,5 @@
-UC01 - 
 
-![casosdeuso](https://github.com/igorvicente0712/livro_facil/assets/79584321/fd5ccf06-b63e-4dc7-8049-12d941e90c02)
+![casosdeuso (1)](https://github.com/igorvicente0712/livro_facil/assets/79584321/b40c65ea-10a9-4e7a-8a24-402ca77d6a5c)
+
+## Tabela de rastreabilidade
+Todo
