@@ -4,6 +4,6 @@
 ## Tabela de rastreabilidade
 |Requisitos Funcionais|Casos de Uso|
 |---|---|
-|RF01, RF02, RF03|UC01|
-|RF04|UC02|
-|RF05|UC03, UC04, UC05|
+|UC01 - Cadastrar|RF01, RF02|
+|UC02 - Logar|RF03|
+|UC03 - Buscar produtos| 
