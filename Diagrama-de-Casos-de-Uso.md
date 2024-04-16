@@ -6,4 +6,9 @@
 |---|---|
 |UC01 - Cadastrar|RF01, RF02|
 |UC02 - Logar|RF03|
-|UC03 - Buscar produtos| 
+|UC03 - Buscar produtos|RF04, RF05, RF06|
+|
+|
+|
+|
+|
