@@ -62,24 +62,25 @@ RF21 - O sistema deve registrar a devolução dos itens
 
 RF22 - O sistema deve solicitar a avaliação do pedido ao cliente
 
+RF23 - O sistema deve permitir a avaliação do estado dos produtos do pedido por parte da equipe de logística
 
 ### Reembolso/Troca
 
-RF23 - O sistema deve permitir que os usuários solicitem reembolsos para pedidos dentro de um prazo especificado após a entrega
+RF24 - O sistema deve permitir que os usuários solicitem reembolsos para pedidos dentro de um prazo especificado após a entrega
 
-RF24 - O sistema deve registrar a solicitação de reembolso/troca com um identificador
+RF25 - O sistema deve registrar a solicitação de reembolso/troca com um identificador
 
-RF25 - O sistema deve apresentar a confirmação da solicitação ao cliente
+RF26 - O sistema deve apresentar a confirmação da solicitação ao cliente
 
-RF26 - O sistema deve registrar se a solicitação foi aprovada ou negada
+RF27 - O sistema deve registrar se a solicitação foi aprovada ou negada
 
-RF27 - O sistema deve apresentar o endereço de devolução dos itens a serem reembolsados ou trocados
+RF28 - O sistema deve apresentar o endereço de devolução dos itens a serem reembolsados ou trocados
 
-RF28 - O sistema deve notificar o setor financeiro sobre o estorno, caso tenha sido escolhido pelo cliente
+RF29 - O sistema deve notificar o setor financeiro sobre o estorno, caso tenha sido escolhido pelo cliente
 
-RF29 - O sistema deve notificar a equipe da troca, caso tenha sido escolhido pelo cliente
+RF30 - O sistema deve notificar a equipe da troca, caso tenha sido escolhido pelo cliente
 
-RF30 - O sistema deve listar os itens para a troca
+RF31 - O sistema deve listar os itens para a troca
 
 # Requisitos Não Funcionais
 
