@@ -32,7 +32,7 @@ RF09 - O sistema deve calcular o custo total do aluguel com base nos livros sele
 
 RF10 - O sistema deve calcular o frete caso seja entrega
 
-RF11 - O sistema deve avaliar o estado do produto
+RF11 - O sistema deve listar os locais de coleta disponíveis caso seja resgate
 
 RF12 - O sistema deve cobrar o pedido de um cartão de crédito ou débito
 
