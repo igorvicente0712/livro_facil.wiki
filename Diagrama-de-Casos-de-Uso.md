@@ -10,7 +10,7 @@
 |UC04 - Fazer pedido|RF04, RF05, RF06|
 |UC05 - Enviar produtos|RF10, RF15|  
 |UC06 - Atualizar status do pedido|RF14, RF16, RF17, RF18, RF19, RF20, RF21|
-|UC07 - Avaliar estado do pedido|
+|UC07 - Avaliar estado do pedido|RF11|
 |UC08 - Avaliar pedido|RF23, RF26|
 |UC09 - Solicitar reembolso/troca|RF22, RF24|
 |UC10 - Realizar reembolso/troca|RF25, RF27, RF28, RF30, RF31|
