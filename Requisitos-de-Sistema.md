@@ -40,8 +40,6 @@ RF13 - O sistema deve checar a validade do cartão
 
 RF14 - O sistema deve registrar a solicitação com um identificador único
 
-[//]: # (RF14 - O sistema deve notificar a confirmação do pedido)
-
 
 ### Entrega
 
@@ -49,41 +47,39 @@ RF15 - O sistema deve emitir a separação dos itens à equipe logística
 
 RF16 - O sistema deve gerar um formulário de envio para o correio
 
-RF17 - O sistema deve gerar os formulário de correio do pedido
+RF17 - O sistema deve atualizar o status de rastreio do pedido
 
-RF18 - O sistema deve atualizar o status de rastreio do pedido
+RF18 - O sistema deve notificar a confirmação de entrega dos correios
 
-RF19 - O sistema deve notificar a confirmação de entrega dos correios
-
-RF20 - O sistema deve solicitar a confirmação da entrega vinda do cliente
+RF19 - O sistema deve solicitar a confirmação da entrega vinda do cliente
 
 
 ### Devolução
 
-RF21 - O sistema deve notificar o prazo de devolução
+RF20 - O sistema deve notificar o prazo de devolução
 
-RF22 - O sistema deve registrar a devolução dos itens
+RF21 - O sistema deve registrar a devolução dos itens
 
-RF23 - O sistema deve solicitar a avaliação do pedido ao cliente
+RF22 - O sistema deve solicitar a avaliação do pedido ao cliente
 
 
 ### Reembolso/Troca
 
-RF24 - O sistema deve permitir que os usuários solicitem reembolsos para pedidos dentro de um prazo especificado após a entrega
+RF23 - O sistema deve permitir que os usuários solicitem reembolsos para pedidos dentro de um prazo especificado após a entrega
 
-RF25 - O sistema deve registrar a solicitação de reembolso/troca com um identificador
+RF24 - O sistema deve registrar a solicitação de reembolso/troca com um identificador
 
-RF26 - O sistema deve apresentar a confirmação da solicitação ao cliente
+RF25 - O sistema deve apresentar a confirmação da solicitação ao cliente
 
-RF27 - O sistema deve registrar se a solicitação foi aprovada ou negada
+RF26 - O sistema deve registrar se a solicitação foi aprovada ou negada
 
-RF28 - O sistema deve apresentar o endereço de devolução dos itens a serem reembolsados ou trocados
+RF27 - O sistema deve apresentar o endereço de devolução dos itens a serem reembolsados ou trocados
 
-RF29 - O sistema deve notificar o setor financeiro sobre o estorno, caso tenha sido escolhido pelo cliente
+RF28 - O sistema deve notificar o setor financeiro sobre o estorno, caso tenha sido escolhido pelo cliente
 
-RF30 - O sistema deve notificar a equipe da troca, caso tenha sido escolhido pelo cliente
+RF29 - O sistema deve notificar a equipe da troca, caso tenha sido escolhido pelo cliente
 
-RF31 - O sistema deve listar os itens para a troca
+RF30 - O sistema deve listar os itens para a troca
 
 # Requisitos Não Funcionais
 
