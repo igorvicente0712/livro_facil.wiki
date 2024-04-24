@@ -1,4 +1,6 @@
- # Especificação de Casos de Uso 
+ # Especificação de Casos de Uso
+
+<!---
 
 | Identificação | UC‐01 Cadastrar |
 | --- | --- |
@@ -48,3 +50,5 @@
 | Atores | Cliente |
 | Pré-condição | O pedido foi entregue. |
 | Pós-condição | O pedido de reembolso/troca é avaliado e segue de acordo com a resposta da equipe. |
+
+-->
