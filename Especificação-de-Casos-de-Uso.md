@@ -20,7 +20,7 @@
 | Atores | Cliente |
 | Pré-condição | O acesso ao Sistema requer que o usuário esteja logado |
 | Pós-condição | O usuário encontra o seu produto e prossegue para o carrinho. |
-***
+
 | Identificação | UC‐04 Fazer Pedido|
 | --- | --- |
 | Função | Permitir que os clientes realizem o pedido. |
