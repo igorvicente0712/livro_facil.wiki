@@ -12,5 +12,5 @@
 |UC06 - Atualizar status do pedido|RF17, RF18, RF19, RF20, RF21|
 |UC07 - Avaliar estado do pedido|RF23|
 |UC08 - Avaliar pedido|RF22|
-|UC09 - Solicitar reembolso/troca|RF24, RF25,RF26|
-|UC10 - Realizar reembolso/troca|RF27, RF28, RF30, RF31|
+|UC09 - Solicitar reembolso/troca|RF24,  RF25, RF26|
+|UC10 - Realizar reembolso/troca|RF27, RF28, RF29, RF30, RF31|
