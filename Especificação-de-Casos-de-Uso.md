@@ -58,12 +58,18 @@
 | Fluxo Alternativo 	|  	|
 | Fluxo Exceção 	| 1. Caso a equipe não receba os livros por conta de atraso, o sistema deve notificar o cliente da multa. <br> 2. Caso a equipe não seja notificada por falta de registro na unidade de recolhimento, o sistema deve listar os contatos das unidades de recolhimento para a equipe de logística entrar em contato; e deve ser registrado no sistema. 	|
 ***
-| Identificação | UC‐08 Avaliar Pedido |
-| --- | --- |
-| Função | Permitir que o cliente avalie o pedido. |
-| Atores | Cliente |
-| Pré-condição | O pedido foi entregue. |
-| Pós-condição | O pedido é avaliado e o feedback é recebido. |
+| Identificação 	| UC-08 – Avaliar Pedido	|
+|---	|---	|
+| Função 	| Permissão que o cliente possa realizar a avaliação do pedido.|
+| Atores 	| Cliente	|
+| Pré-condição 	| O serviço oferecido para cliente já esteja no fim de prazo
+.	|
+| Pós-condição 	| O Sistema Possui a avaliação do cliente qual classifica nossos serviços .|
+| Fluxo principal 	| 1. O Sistema disponibiliza o Formulario da avaliação do pedido. <br> 2. O Cliente avalia o Pedido. <br> 3. O sistema mostra o formulário de avaliação
+. <br> 4. O sistema registra a avaliação. 	|
+| Fluxo Alternativo 	| O Cliente não preenche a avaliação; qual o sistema pede novamente pela avaliação. 
+  	|
+| Fluxo Exceção 	| 1. Caso o cliente não receber seus pedidos por imprevisos. O sistema deve notificar o cliente e do atraso. <br> 2. Caso o cliete cancele o pedido, a avaliação do pedido deve ser anulada. 	|
 ***
 | Identificação | UC‐09 Solicitar Reembolso/Troca |
 | --- | --- |
