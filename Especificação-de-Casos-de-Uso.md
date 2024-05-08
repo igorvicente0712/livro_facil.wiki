@@ -70,12 +70,16 @@
 | Fluxo Alternativo 	| O Cliente não preenche a avaliação; qual o sistema pede novamente pela avaliação.|
 | Fluxo Exceção 	| 1. Caso o cliente não receber seus pedidos por imprevisos. O sistema deve notificar o cliente e do atraso. <br> 2. Caso o cliete cancele o pedido, a avaliação do pedido deve ser anulada. |
 ***
-| Identificação | UC‐09 Solicitar Reembolso/Troca |
-| --- | --- |
-| Função | Permitir que o cliente emita um pedido de reembolso/troca. |
-| Atores | Cliente |
-| Pré-condição | O pedido foi entregue. |
-| Pós-condição | O pedido de reembolso/troca é avaliado e segue de acordo com a resposta da equipe. |
+| Identificação 	| UC‐09 Solicitar Reembolso/Troca	|
+|---	|---	|
+| Função 	| Permite que o cliente emita um pedido de reembolso/troca.|
+| Atores 	| Cliente	|
+| Pré-condição 	| O pedido do cliente ja foi entregue ou se arrependeu da compra .|
+| Pós-condição 	| A solicitação do reembolso/troca foi avaliada e segue de acordo com a resposta da equipe responsável .|
+| Fluxo principal | 1. 1. O cliente solicita reembolso/troca. <br> 2. O sistema Registra a solicitação de reembolso/troca como um identificador. <br> 3. A equipe avalia a solicitação. <br>4 .O sistema registra a solicitação como aprovada ou negada. |
+| Fluxo Alternativo 	| 1. A solicitação pode ser cancelada pelo cliente. <br> 2. O prazo de solicitação atingiu tempo limite após a entrega.|
+| Fluxo Exceção 	| Caso o cliente não preencheu ou deixou incompleta para a solicitação o sistema anula o a solicitação de reembolso/troca
+. |
 ***
 | Identificação 	| UC-10 – Realizar o reembolso/troca 	|
 |---	|---	|
