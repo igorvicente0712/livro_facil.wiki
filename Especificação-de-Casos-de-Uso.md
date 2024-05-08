@@ -30,6 +30,17 @@
 | Fluxo Alternativo 	| 1. O cliente já escolheu os itens e colocou no carrinho.<br>2. O cliente escolheu o método de coleta.<br>3. O sistema apresenta os possíveis locais de coleta.<br>5. O sistema calcula o preço do pedido.<br>6. O cliente escolhe e preenche o método de pagamento.<br>7. O sistema valida o cartão.<br>8. O sistema valida o pedido com um separador único 	|
 | Fluxo Exceção 	| 1. Caso o local de entrega/coleta seja inválido, deve ser emitido um aviso pelo sistema.<br>2. Caso o pagamento não seja realizado por erro de sistema, o cliente é notificado. 	|
 ***
+| Identificação 	| Enviar Produtos - UC-05 	|
+|---	|---	|
+| Função 	| Separar os produtos para envio. 	|
+| Atores 	| Equipe de Logística. 	|
+| Pré-condição 	| Deve existir um pedido em andamento. 	|
+| Pós-condição 	| O pedido já foi separado e é enviado para os correios. 	|
+| Fluxo principal 	| 1. O sistema emiti a separação dos itens à equipe logística<br>2. O sistema gera um formulário de envio para o correio<br>3. O sistema atualiza o status de rastreio do pedido<br>4. O sistema notifica a confirmação de entrega dos correios<br>5. O sistema solicita a confirmação da entrega vinda do cliente 	|
+| Fluxo Alternativo 	|  	|
+| Fluxo Exceção 	|  	|
+***
+
 | Identificação | UC‐06 Atualizar o status dos livros |
 | --- | --- |
 | Função | Permitir que a equipe de logística e o cliente atualizem o status do pedido. |
