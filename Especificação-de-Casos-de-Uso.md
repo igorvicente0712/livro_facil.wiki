@@ -5,15 +5,18 @@
 | Pré-condição 	| O usuário deve aceitar os termos de serviço. 	|
 | Pós-condição 	| O usuário é cadastrado no sistema e tem acesso à sua conta. 	|
 | Fluxo principal 	| 1. O cliente preenche os dados.<br>2. O cliente aceita os termos.<br>3. O sistema cadastra o usuário.<br>4. O sistema envia o usuário para o aplicativo 	|
-| Fluxo Alternativo 	|  	|
+| Fluxo Alternativo 	| - O cliente já possui conta e é levado para área de login. 	|
 | Fluxo Exceção 	| 1. O cliente preenche os dados.<br>2. O cliente nega os termos.<br>3. O sistema barra o cadastro do usuário. 	|
 ***
-| Identificação | UC‐02 Logar |
-| --- | --- |
-| Função | Entrar na conta no Aplicativo da Livro Facil, assim podendo utilizar o App |
-| Atores | Cliente |
-| Pré-condição | O usuário deve estar cadastrado no sistema da Livro Facil. |
-| Pós-condição | O usuário é autenticado no sistema e tem acesso à sua conta. |
+| Identificação 	| UC‐02 Logar 	|
+|---	|---	|
+| Função 	| Entrar na conta no Aplicativo da Livro Facil, assim podendo utilizar o App 	|
+| Atores 	| Cliente 	|
+| Pré-condição 	| O usuário é autenticado no sistema e tem acesso à sua conta. 	|
+| Pós-condição 	| O usuário deve estar cadastrado no sistema da Livro Facil. 	|
+| Fluxo principal 	| 1. O cliente preenche os dados.<br>2. O sistema verifica as credenciais do usuário.<br>3. O sistema aceita as credenciais.<br>4. O sistema envia o usuário para o aplicativo 	|
+| Fluxo Alternativo 	| - O cliente não possui conta e é levado para área de cadastro. 	|
+| Fluxo Exceção 	| 1. O cliente preenche os dados.<br>2. O sistema verifica as credenciais do usuário.<br>3. O sistema nega as credenciais. 	|
 ***
 | Identificação | UC‐03 Buscar Produtos|
 | --- | --- |
