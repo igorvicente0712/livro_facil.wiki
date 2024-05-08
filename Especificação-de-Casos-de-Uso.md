@@ -76,7 +76,7 @@
 | Atores 	| Cliente	|
 | Pré-condição 	| O pedido do cliente ja foi entregue ou se arrependeu da compra .|
 | Pós-condição 	| A solicitação do reembolso/troca foi avaliada e segue de acordo com a resposta da equipe responsável .|
-| Fluxo principal | 1. 1. O cliente solicita reembolso/troca. <br> 2. O sistema Registra a solicitação de reembolso/troca como um identificador. <br> 3. A equipe avalia a solicitação. <br>4 .O sistema registra a solicitação como aprovada ou negada. |
+| Fluxo principal | 1. O cliente solicita reembolso/troca. <br> 2. O sistema Registra a solicitação de reembolso/troca como um identificador. <br> 3. A equipe avalia a solicitação. <br>4 .O sistema registra a solicitação como aprovada ou negada. |
 | Fluxo Alternativo 	| 1. A solicitação pode ser cancelada pelo cliente. <br> 2. O prazo de solicitação atingiu tempo limite após a entrega.|
 | Fluxo Exceção 	| Caso o cliente não preencheu ou deixou incompleta para a solicitação o sistema anula o a solicitação de reembolso/troca.|
 ***
