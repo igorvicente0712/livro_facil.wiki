@@ -20,7 +20,7 @@
 ***
 | Identificação 	| UC‐03 Busca Produtos|
 |---	|---	|
-| Função 	| Permite.|
+| Função 	| Permite a função de catalogar e listar os produtos para uma busca do produto.|
 | Atores 	| Cliente	|
 | Pré-condição 	| O acesso ao Sistema requer que o usuário esteja logado.|
 | Pós-condição 	| O usuário encontra o seu produto e prossegue para o carrinho.|
