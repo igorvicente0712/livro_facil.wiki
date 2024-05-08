@@ -20,12 +20,15 @@
 | Pré-condição | O acesso ao Sistema requer que o usuário esteja logado |
 | Pós-condição | O usuário encontra o seu produto e prossegue para o carrinho. |
 ***
-| Identificação | UC‐04 Fazer Pedido|
-| --- | --- |
-| Função | Permitir que os clientes realizem o pedido. |
-| Atores | Cliente |
-| Pré-condição | O carrinho deve conter pelo menos um livro. |
-| Pós-condição | O pedido foi bem-sucedido e o processo de envio começa. |
+| Identificação 	| Fazer Pedido – UC-04 	|
+|---	|---	|
+| Função 	| Permitir que o cliente possa emitir o pedido. 	|
+| Atores 	| Cliente. 	|
+| Pré-condição 	| Já tenha um produto escolhido no carrinho. 	|
+| Pós-condição 	| O pedido é emitido e entra em fase de separação. 	|
+| Fluxo principal 	| 1. O cliente já escolheu os itens e colocou no carrinho.<br>2. O cliente escolheu o método de entrega.<br>3. O cliente o local de entrega.<br>4. O sistema calcula o frete.<br>5. O sistema calcula o preço do pedido.<br>6. O cliente escolhe e preenche o método de pagamento.<br>7. O sistema valida o cartão.<br>8. O sistema valida o pedido com um separador único 	|
+| Fluxo Alternativo 	| 1. O cliente já escolheu os itens e colocou no carrinho.<br>2. O cliente escolheu o método de coleta.<br>3. O sistema apresenta os possíveis locais de coleta.<br>5. O sistema calcula o preço do pedido.<br>6. O cliente escolhe e preenche o método de pagamento.<br>7. O sistema valida o cartão.<br>8. O sistema valida o pedido com um separador único 	|
+| Fluxo Exceção 	| 1. Caso o local de entrega/coleta seja inválido, deve ser emitido um aviso pelo sistema.<br>2. Caso o pagamento não seja realizado por erro de sistema, o cliente é notificado. 	|
 ***
 | Identificação | UC‐06 Atualizar o status dos livros |
 | --- | --- |
