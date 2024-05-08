@@ -35,15 +35,15 @@
 | Pré-condição | O pedido é separado e despachado. |
 | Pós-condição | Ambos os lados confirmam e o pedido foi entregue. |
 
-| Identificação     | UC-07 – Avaliar estado dos livros                                                                                                                                                                                                                                                                                                                   |
-|-------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Função            | O estado dos livros de um pedido deve ser avaliado e registrado no sistema após sua devolução em uma das unidades de recolhimento de livros para finalizar o pedido.                                                                                                                                                                                |
-| Atores            | Equipe de Logistica                                                                                                                                                                                                                                                                                                                                 |
-| Pré-condição      | Os livros de um pedido devem ter sido devolvidos por parte do cliente e registrado pela unidade de recolhimento.                                                                                                                                                                                                                                    |
-| Pós-condição      | O sistema deve estar preenchido com a condição dos livros; o cliente deve estar informado da avaliação.                                                                                                                                                                                                                                             |
-| Fluxo principal   |  1. O sistema notifica a equipe sobre a devolução dos livros. </br> 2. O sistema deve listar os livros referentes ao pedido </br> 3. A equipe seleciona realizar a avaliação </br> 4. O sistema mostra o formulário de avaliação </br>5. A equipe preenche a avaliação. </br>6. O sistema registra o resultado.                                     |
-| Fluxo Alternativo |                                                                                                                                                                                                                                                                                                                                                     |
-| Fluxo Exceção     | 1. Caso a equipe não receba os livros por conta de atraso, o sistema deve notificar o cliente da multa. </br> 2. Caso a equipe não seja notificada por falta de registro na unidade de recolhimento, o sistema deve listar os contatos das unidades de recolhimento para a equipe de logística entrar em contato; e deve ser registrado no sistema. |
+| Identificação 	| UC-07 – Avaliar estado dos livros 	|
+|---	|---	|
+| Função 	| O estado dos livros de um pedido deve ser avaliado e registrado no sistema após sua devolução em uma das unidades de recolhimento de livros para finalizar o pedido. 	|
+| Atores 	| Equipe de Logistica 	|
+| Pré-condição 	| Os livros de um pedido devem ter sido devolvidos por parte do cliente e registrado pela unidade de recolhimento. 	|
+| Pós-condição 	| O sistema deve estar preenchido com a condição dos livros; o cliente deve estar informado da avaliação. 	|
+| Fluxo principal 	|  1. O sistema notifica a equipe sobre a devolução dos livros.   </br> 2. O sistema deve listar os livros referentes ao pedido </br> 3. A equipe seleciona realizar a avaliação </br> 4. O sistema mostra o formulário de avaliação </br>5. A equipe preenche a avaliação. </br>6. O sistema registra o resultado. 	|
+| Fluxo Alternativo 	|  	|
+| Fluxo Exceção 	| 1. Caso a equipe não receba os livros por conta de atraso, o sistema deve notificar o cliente da multa. </br> 2. Caso a equipe não seja notificada por falta de registro na unidade de recolhimento, o sistema deve listar os contatos das unidades de recolhimento para a equipe de logística entrar em contato; e deve ser registrado no sistema. 	|
 
 | Identificação | UC‐08 Avaliar Pedido |
 | --- | --- |
