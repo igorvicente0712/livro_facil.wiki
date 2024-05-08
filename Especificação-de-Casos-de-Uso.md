@@ -1,10 +1,12 @@
- 
-| Identificação | UC‐01 Cadastrar |
-| --- | --- |
-| Função | Cadastrar a conta no Aplicativo da Livro Facil, assim podendo utilizar o App. |
-| Atores | Cliente |
-| Pré-condição | O usuário deve aceitar os termos de serviço. |
-| Pós-condição | O usuário é cadastrado no sistema e tem acesso à sua conta. |
+| Identificação 	| UC‐01 Cadastrar 	|
+|---	|---	|
+| Função 	| Cadastrar a conta no Aplicativo da Livro Facil, assim podendo utilizar o App. 	|
+| Atores 	| Cliente 	|
+| Pré-condição 	| O usuário deve aceitar os termos de serviço. 	|
+| Pós-condição 	| O usuário é cadastrado no sistema e tem acesso à sua conta. 	|
+| Fluxo principal 	| 1. O cliente preenche os dados.<br>2. O cliente aceita os termos.<br>3. O sistema cadastra o usuário.<br>4. O sistema envia o usuário para o aplicativo 	|
+| Fluxo Alternativo 	|  	|
+| Fluxo Exceção 	| 1. O cliente preenche os dados.<br>2. O cliente nega os termos.<br>3. O sistema barra o cadastro do usuário. 	|
 ***
 | Identificação | UC‐02 Logar |
 | --- | --- |
