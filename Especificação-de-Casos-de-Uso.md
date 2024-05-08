@@ -63,8 +63,8 @@
 | Função 	| Caso um cliente realize a solicitação de reembolso/troca, a mesma deve ser avaliada, realizada e registrada no sistema. 	|
 | Atores 	| Equipe financeira 	|
 | Pré-condição 	| O cliente deve ter realizado a solicitação de reembolso/troca através do formulário apresentado no aplicativo. 	|
-| Pós-condição 	| - Deve ser registrado no sistema a situação final da solicitação. <br><br>- O cliente deve receber seu dinheiro de volta ou a equipe logística deve ser notificada do envio de um novo livro para troca. 	|
-| Fluxo principal 	| 1. A equipe financeira é notificada com a solicitação do cliente.<br><br>2. O sistema lista as informações do pedido para a avaliação.<br><br>3. O sistema apresenta os dados do cliente necessários para a realização do reembolso, caso esse seja o caso.<br><br>4. A equipe logística é notificada em caso de troca.<br><br>5. A equipe registra no sistema o resultado da avaliação da solicitação.<br> 	|
+| Pós-condição 	| - Deve ser registrado no sistema a situação final da solicitação. <br>- O cliente deve receber seu dinheiro de volta ou a equipe logística deve ser notificada do envio de um novo livro para troca. 	|
+| Fluxo principal 	| 1. A equipe financeira é notificada com a solicitação do cliente.<br>2. O sistema lista as informações do pedido para a avaliação.<br>3. O sistema apresenta os dados do cliente necessários para a realização do reembolso, caso esse seja o caso.<br>4. A equipe logística é notificada em caso de troca.<br>5. A equipe registra no sistema o resultado da avaliação da solicitação.<br> 	|
 | Fluxo Alternativo 	| 1. A equipe pode procurar as informações de contato do cliente para pedir mais detalhes para realizar a avaliação, dentro do sistema. 	|
-| Fluxo Exceção 	| 1. Caso a solicitação seja inválida, a mesma deve ser registrada como tal no sistema.<br><br>2. Caso o pagamento não seja realizado por erro de sistema, a equipe financeira é notificada novamente. 	|
+| Fluxo Exceção 	| 1. Caso a solicitação seja inválida, a mesma deve ser registrada como tal no sistema.<br>2. Caso o pagamento não seja realizado por erro de sistema, a equipe financeira é notificada novamente. 	|
 
