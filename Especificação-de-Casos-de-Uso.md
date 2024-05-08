@@ -18,12 +18,15 @@
 | Fluxo Alternativo 	| - O cliente não possui conta e é levado para área de cadastro. 	|
 | Fluxo Exceção 	| 1. O cliente preenche os dados.<br>2. O sistema verifica as credenciais do usuário.<br>3. O sistema nega as credenciais. 	|
 ***
-| Identificação | UC‐03 Buscar Produtos|
-| --- | --- |
-| Função | Permitir que Clientes procurem produtos no Aplicativo do Livro Facil |
-| Atores | Cliente |
-| Pré-condição | O acesso ao Sistema requer que o usuário esteja logado |
-| Pós-condição | O usuário encontra o seu produto e prossegue para o carrinho. |
+| Identificação 	| UC‐03 Busca Produtos|
+|---	|---	|
+| Função 	| Permite.|
+| Atores 	| Cliente	|
+| Pré-condição 	| O acesso ao Sistema requer que o usuário esteja logado.|
+| Pós-condição 	| O usuário encontra o seu produto e prossegue para o carrinho.|
+| Fluxo principal | 1. O cliente abre o catalogo dos produto. <br> 2. O sistema mostra o a disponibilidade dos produtos.|
+| Fluxo Alternativo 	| O cliente visualiza produtos não disponiveis .|
+| Fluxo Exceção 	| O Sistema pode apresentar erros de disponibilidade, aonde será emitido uma notificação para correção do problema.|
 ***
 | Identificação 	| Fazer Pedido – UC-04 	|
 |---	|---	|
@@ -69,7 +72,7 @@
 | Atores 	| Cliente	|
 | Pré-condição 	| O serviço oferecido para cliente já esteja no fim de prazo.|
 | Pós-condição 	| O Sistema Possui a avaliação do cliente qual classifica nossos serviços .|
-| Fluxo principal | 1. O Sistema disponibiliza o Formulario da avaliação do pedido. <br> 2. O Cliente avalia o Pedido. <br> 3. O sistema mostra o formulário de avaliação. <br>4.O sistema registra a avaliação. |
+| Fluxo principal | 1. O Sistema disponibiliza o Formulario da avaliação do pedido. <br> 2. O Cliente avalia o Pedido. <br> 3. O sistema Registra o formulário de avaliação. |
 | Fluxo Alternativo 	| |
 | Fluxo Exceção 	| 1. Caso o cliente não recebe seus pedidos por imprevisos. O sistema deve notificar o cliente e do atraso. <br> 2. Caso o cliente cancele o pedido, a avaliação do pedido deve ser anulada. <br> 3. O Cliente não preenche a avaliação; qual o sistema pede novamente pela avaliação. |
 ***
