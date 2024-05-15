@@ -55,6 +55,7 @@
 | Atores | CLiente, Equipe de Logistica |
 | Pré-condição | O pedido é separado e despachado. |
 | Pós-condição | Ambos os lados confirmam e o pedido foi entregue. |
+| Fluxo principal | 1. O sistema atualiza status de pedido <br> 2. O sistema confirma a checa a entrega dos pedidos <br> 3. O cliente confirma e está ciente da situação e prazos do pedido <br> .5 O sistema registra o pedido 
 ***
 | Identificação 	| UC-07 – Avaliar estado dos livros 	|
 |---	|---	|
