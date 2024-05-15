@@ -46,7 +46,7 @@
 | Pós-condição 	| O pedido já foi separado e é enviado para os correios. 	|
 | Fluxo principal 	| 1. O sistema emiti a separação dos itens à equipe logística<br>2. O sistema gera um formulário de envio para o correio<br>3. O sistema atualiza o status de rastreio do pedido<br>4. O sistema notifica a confirmação de entrega dos correios<br>5. O sistema solicita a confirmação da entrega vinda do cliente 	|
 | Fluxo Alternativo 	|  	|
-| Fluxo Exceção 	|  	|
+| Fluxo Exceção 	|	|
 ***
 
 | Identificação | UC‐06 Atualizar o status dos livros |
@@ -55,7 +55,9 @@
 | Atores | CLiente, Equipe de Logistica |
 | Pré-condição | O pedido é separado e despachado. |
 | Pós-condição | Ambos os lados confirmam e o pedido foi entregue. |
-| Fluxo principal | 1. O sistema atualiza status de pedido <br> 2. O sistema confirma a checa a entrega dos pedidos <br> 3. O cliente confirma e está ciente da situação e prazos do pedido <br> .5 O sistema registra o pedido 
+| Fluxo principal | 1. O sistema atualiza status de pedido <br> 2. O sistema confirma a checa a entrega dos pedidos <br> 3. O cliente confirma e está ciente da situação e prazos do pedido <br> .4 O sistema registra o pedido 
+| Fluxo Alternativo 	| 	|
+| Fluxo Exceção |1. O cliente não recebeu a compra , aonde foi estornado qual o sistema notifica novamente a tentativa de entrega 	|
 ***
 | Identificação 	| UC-07 – Avaliar estado dos livros 	|
 |---	|---	|
