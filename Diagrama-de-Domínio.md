@@ -4,4 +4,4 @@
 
 
 
-|Classes	|Descrição	|
+| Classe	| Descrição 	|
