@@ -5,3 +5,12 @@
 
 
 | Classe	| Descrição 	|
+|---	|---	|
+| Usuário	| Representa um usuário no sistema, que pode ser um cliente ou um funcionário. Armazena informações básicas do usuário. 	|
+| Cliente	| Representa um cliente no sistema, contendo informações específicas como documentos e telefone.	|
+| Funcionário	| Representa um funcionário no sistema, que pode pertencer ao departamento de logística ou financeira.	|
+| Livro	| Representa um livro disponível para pedido no sistema	|
+|---	|---	|
+|---	|---	|
+|---	|---	|
+|---	|---	|
