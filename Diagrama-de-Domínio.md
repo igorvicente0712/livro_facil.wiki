@@ -1,6 +1,6 @@
 
+![Diagrama de Dominio2 drawio](https://github.com/igorvicente0712/livro_facil/assets/81196129/94c26c70-7155-4617-9025-99b16d54356c)
 
-![DIagrama de Dominio drawio (2)](https://github.com/igorvicente0712/livro_facil/assets/81196129/72213ed5-e121-4618-bba9-9915635ba07c)
 
 
 [Dicionário]
