@@ -15,6 +15,6 @@
 | Avaliação	| Representa a avaliação de um pedido por um Cliente, incluindo a avaliação do pedido em si, da entrega e comentários adicionais.	|
 | AvaliaçãoProdutos	| Representa a avaliação dos produtos devolvidos em um pedido, feita pela equipe de Logística.	|
 | Devolução	| Representa o processo de devolução de um pedido. 	|
-| Pagamento	| Representa um pagamento realizado, com informações sobre o método de pagamento, status (pendente, aprovado, cancelado) e valor..	|
+| Pagamento	| Representa um pagamento realizado, com informações sobre o método de pagamento, status (pendente, aprovado, cancelado) e valor.	|
 | Logística	| Representa a entidade responsável pelo processo de logística, com um identificador único e o nome do responsável.|
 | Financeira	| Representa o departamento financeiro do sistema, com o nome do gestor e o nome do departamento.	|
