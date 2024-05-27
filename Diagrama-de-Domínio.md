@@ -1,6 +1,7 @@
 
+![image](https://github.com/igorvicente0712/livro_facil/assets/81196129/dba7aa4f-aab5-491d-80df-de8c649a22b2)
 
-![image](https://github.com/igorvicente0712/livro_facil/assets/81196129/ecf9e15d-e121-4e11-92f8-e30efdcdf847)
+
 
 
 [Dicionário]
